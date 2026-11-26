@@ -109,7 +109,7 @@ Here are some ideas to get you started:
 **LovAble**
 * [Book Club InterActive ShowCase](https://demobookclub.lovable.app/)
 * [ƊⱭȾɅViƧi🧿Ƞ&trade;           ](https://datavisionone.lovable.app)
-* Floor Plan Private Project
+* Floor Plan Project
 
 **Web Pages MockUp/Demo**
 * [PicPostMe                               ](https://picpostme.vercel.app/)
