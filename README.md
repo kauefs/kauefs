@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 # <p align=center><ins>ƊⱭȾɅViƧi&#x1F9FF;Ƞ</ins>&trade;</p>
 
-[![AIaaS                ](https://img.shields.io/badge/Artificial_Intelligence_as_a_Service-FFFFFF?style=plastic&label=ƊⱭȾɅViƧi&#x1F9FF;Ƞ&trade;&labelColor=0065FF)](https://datavision.one/)
+[![AIaaS                ](https://img.shields.io/badge/Artificial_Intelligence_as_a_Service-FFFFFF?style=plastic&label=ƊⱭȾɅViƧi&#x1F9FF;Ƞ&trade;&labelColor=0065FF)](https://datavision.one)
 
 <img   src='https://capsule-render.vercel.app/api?type=waving&color=0065FF&height=100&section=head' width=100% />
 
@@ -30,8 +30,8 @@ Here are some ideas to get you started:
 <br>
 [![License              ](https://img.shields.io/badge/Apache_2.0-D22128?style=flat&logo=apache&logoColor=CB2138&label=License&labelColor=6D6E71)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Medium               ](https://img.shields.io/badge/-000000?logo=medium&logoColor=FFFFFF)](https://medium.com/@kauefs)
-[![LinkedIn             ](https://img.shields.io/badge/in-0077B5?logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/kauefs/)
-[![Python               ](https://img.shields.io/badge/3-646464?logo=python&logoColor=FFDE57&labelColor=4584B6&color=646464)](https://www.python.org/)<br>
+[![LinkedIn             ](https://img.shields.io/badge/in-0077B5?logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/kauefs)
+[![Python               ](https://img.shields.io/badge/3-646464?logo=python&logoColor=FFDE57&labelColor=4584B6&color=646464)](https://www.python.org)<br>
 [![Contributions Welcome](https://img.shields.io/badge/Welcome-4CAF50?logo=apple&logoColor=FFFFFF&label=Contributions&labelColor=6D6E71)](https://github.com/kauefs/portfolio/issues)
 
 ![ƊⱭȾɅViƧi🧿Ƞ          ](https://raw.githubusercontent.com/kauefs/StreamLit/%40/img/DataVisionEye.png)
@@ -43,18 +43,18 @@ Here are some ideas to get you started:
 <div align=center>
 <p>🧑🏻‍💻DS/ML (AIaaS) CV/DL☁️</p>
 <p>
-    <a href=https://www.python.org/                      target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg            width=35  height=35       alt=Python     />
-    <a href=https://code.visualstudio.com/               target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg  width=35  height=35       alt=vsCode     />
-    <a href=https://www.tensorflow.org/                  target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg        width=35  height=35       alt=TensorFlow />
-    <a href=https://pytorch.org/                         target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg           width=35  height=35       alt=PyTorch    />
-    <a href=https://www.r-project.org                    target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang.svg                     width=35  height=35       alt=R          />
+    <a href=https://www.python.org                      target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg            width=35  height=35       alt=Python     />
+    <a href=https://code.visualstudio.com               target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg  width=35  height=35       alt=vsCode     />
+    <a href=https://www.tensorflow.org                  target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg        width=35  height=35       alt=TensorFlow />
+    <a href=https://pytorch.org                         target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg           width=35  height=35       alt=PyTorch    />
+    <a href=https://www.r-project.org                   target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang.svg                     width=35  height=35       alt=R          />
  <br>
-    <a href=https://www.oracle.com/developer/javascript/ target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg        width=35  height=35       alt=JavaScript />
-    <a href=https://www.w3.org/Style/CSS/                target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg              width=35  height=35       alt=CSS        />
-    <a href=https://html.spec.whatwg.org/                target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg             width=35  height=35       alt=HTML       />
-    <a href=https://nodejs.org/                          target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg            width=35  height=35       alt=NodeJS     />
-    <a href=https://react.dev/                           target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg             width=35  height=35       alt=ReAct      />
-    <a href=https://www.djangoproject.com/               target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg            width=35  height=35       alt=dJango     />
+    <a href=https://www.oracle.com/developer/javascript target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg        width=35  height=35       alt=JavaScript />
+    <a href=https://www.w3.org/Style/CSS                target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg              width=35  height=35       alt=CSS        />
+    <a href=https://html.spec.whatwg.org                target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg             width=35  height=35       alt=HTML       />
+    <a href=https://nodejs.org                          target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg            width=35  height=35       alt=NodeJS     />
+    <a href=https://react.dev                           target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg             width=35  height=35       alt=ReAct      />
+    <a href=https://www.djangoproject.com               target='_blank' rel='noopener noreferrer'><img src=https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg            width=35  height=35       alt=dJango     />
 </p>
 </div>
 
@@ -85,6 +85,7 @@ Here are some ideas to get you started:
 * [Churn Prediction                        ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/Churn.ipynb)
 * [Credit Risk                 (XGBoost)   ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/CreditRisk.ipynb)
 * [Credit Card Fraud Detection (CCFD)      ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/CCFD.ipynb)
+* [mplSoccer                               ](https://colab.research.google.com/github/kauefs/DS/blob/%40/notebooks/mplSoccer.ipynb)
 * [Boston Housing                          ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/BostonHousing.ipynb)
 * [Auto Machine Learning: Time Series      ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/TimeSeriesAutoML.ipynb)
 * [Auto Machine Learning: Regression       ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/RegressionAutoML.ipynb)
@@ -94,27 +95,27 @@ Here are some ideas to get you started:
 
 [![StreamLit](https://img.shields.io/badge/DashBoards-FAFAFA?style=flat&logo=streamlit&logoColor=FF4B4B&label=StreamLit&labelColor=FAFAFA&color=FAFAFA)](https://streamlit.io)
 * [ƊⱭȾɅViƧi🧿Ƞ&trade; ViƧi🧿Ƞ ƊⱭȾɅ ChatBot](https://datavision-chatbot.streamlit.app)
-* [Brazil 🇧🇷 International Tourist Arrivals](https://tourismbr.streamlit.app/)
-* [Data Area Salaries DashBoard            ](https://datasalaries.streamlit.app/)
-* [In Search of a Warming!                 ](https://warming.streamlit.app/)
-* [COVID19 in Brazil                       ](https://covid19br.streamlit.app/)
-* [COVID19                                 ](https://covid19charts.streamlit.app/)
-* [Stocks                                  ](https://yfstocks.streamlit.app/)
-* [Inside Sydney Airbnb                    ](https://sydney.streamlit.app/)
-* [Uber NYC                                ](https://ubernyc.streamlit.app/)
-* [Accidents in SP                         ](https://accidentssp.streamlit.app/)
-* [Sao Paulo Criminality                   ](https://criminality.streamlit.app/)
-* [DEMO                                    ](https://daemon.streamlit.app/)
+* [Brazil 🇧🇷 International Tourist Arrivals](https://tourismbr.streamlit.app)
+* [Data Area Salaries DashBoard            ](https://datasalaries.streamlit.app)
+* [In Search of a Warming!                 ](https://warming.streamlit.app)
+* [COVID19 in Brazil                       ](https://covid19br.streamlit.app)
+* [COVID19                                 ](https://covid19charts.streamlit.app)
+* [Stocks                                  ](https://yfstocks.streamlit.app)
+* [Inside Sydney Airbnb                    ](https://sydney.streamlit.app)
+* [Uber NYC                                ](https://ubernyc.streamlit.app)
+* [Accidents in SP                         ](https://accidentssp.streamlit.app)
+* [Sao Paulo Criminality                   ](https://criminality.streamlit.app)
+* [DEMO                                    ](https://daemon.streamlit.app)
 
 **LovAble**
-* [Book Club InterActive ShowCase](https://demobookclub.lovable.app/)
+* [Book Club InterActive ShowCase](https://demobookclub.lovable.app)
 * [ƊⱭȾɅViƧi🧿Ƞ&trade;           ](https://datavisionone.lovable.app)
 * Floor Plan Project
 
 **Web Pages MockUp/Demo**
-* [PicPostMe                               ](https://picpostme.vercel.app/)
-* [Vermeer                                 ](https://vermeer.vercel.app/)
-* [SpotiFy                                 ](https://spotyfi.vercel.app/)
+* [PicPostMe                               ](https://picpostme.vercel.app)
+* [Vermeer                                 ](https://vermeer.vercel.app)
+* [SpotiFy                                 ](https://spotyfi.vercel.app)
 * [DataBase                                ](https://devx-kb.vercel.app)
 
 **Web Games (DEMO)**
@@ -127,7 +128,7 @@ Here are some ideas to get you started:
   
 ![visitors     ](https://vbr.nathanchung.dev/badge?page_id=kauefs&lcolor=000000&color=000000&style=plastic&logo=Github&logoColor=FFFFFF&hit=true)
 
-[![ƊⱭȾɅViƧi🧿Ƞ](https://img.shields.io/badge/ƊⱭȾɅViƧi🧿Ƞ&trade;-0065FF?style=plastic&logoColor=0065FF&label=&copy;2026&labelColor=0065FF)](https://datavision.one/)
+[![ƊⱭȾɅViƧi🧿Ƞ](https://img.shields.io/badge/ƊⱭȾɅViƧi🧿Ƞ&trade;-0065FF?style=plastic&logoColor=0065FF&label=&copy;2026&labelColor=0065FF)](https://datavision.one)
 
 <!--<img src='https://capsule-render.vercel.app/api?type=waving&color=0065FF&height=100&section=footer' width=100%/>-->
 
