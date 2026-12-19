@@ -80,7 +80,7 @@ Here are some ideas to get you started:
 
 ![Colab](https://colab.research.google.com/assets/colab-badge.svg)
 
-* [OSMnx: Open   Street  Map               ](https://colab.research.google.com/drive/1Deson7OYimEV_6LkzXWj-rvdL9RpO02d?usp=sharing)
+* [OSMnx: Open   Street  Map               ](https://colab.research.google.com/drive/1Deson7OYimEV_6LkzXWj-rvdL9RpO02d)
 * [ GTFS: Sydney Ferries NetWork           ](https://colab.research.google.com/github/kauefs/DS/blob/%40/notebooks/GTFS.ipynb)
 * [Churn Prediction                        ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/Churn.ipynb)
 * [Credit Risk                 (XGBoost)   ](https://colab.research.google.com/github/kauefs/ML/blob/%40/notebooks/CreditRisk.ipynb)
@@ -110,7 +110,7 @@ Here are some ideas to get you started:
 **LovAble**
 * [Book Club InterActive ShowCase](https://demobookclub.lovable.app)
 * [ƊⱭȾɅViƧi🧿Ƞ&trade;           ](https://datavisionone.lovable.app)
-* Floor Plan Project
+* Floor Plan Private Project
 
 **Web Pages MockUp/Demo**
 * [PicPostMe                               ](https://picpostme.vercel.app)
